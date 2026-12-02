@@ -1,7 +1,7 @@
 ---
 title: "Teaching"
 summary: "Teaching computational methods to life scientists"
-date: 2026-01-01T00:00:00Z
+type: research
 ---
 
 <div class="not-prose max-w-3xl mb-12">
