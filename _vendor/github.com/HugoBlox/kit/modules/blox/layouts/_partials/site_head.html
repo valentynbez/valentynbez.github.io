@@ -3,7 +3,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <meta name="generator" content="Hugo Blox Kit {{ site.Data.hugoblox.version }}" />
+  <meta name="generator" content="Hugo Blox Kit {{ hugo.Data.hugoblox.version }}" />
 
   {{/* EXTENSIBILITY HOOK: HEAD-START */}}
   {{ partial "functions/get_hook" (dict "hook" "head-start" "context" .) }}
@@ -18,12 +18,12 @@
 {{ $superuser_role := "" }}
 
 {{/* Prefer is_owner flag, fallback to slug 'me' */}}
-{{ range $slug, $data := site.Data.authors }}
+{{ range $slug, $data := hugo.Data.authors }}
   {{ if and (not $superuser_slug) ($data.is_owner) }}
     {{ $superuser_slug = $slug }}
   {{ end }}
 {{ end }}
-{{ if and (eq $superuser_slug "") (index site.Data.authors "me") }}
+{{ if and (eq $superuser_slug "") (index hugo.Data.authors "me") }}
   {{ $superuser_slug = "me" }}
 {{ end }}
 
@@ -51,7 +51,7 @@
   {{ range .Translations }}
     <link rel="alternate" hreflang="{{ .Lang }}" href="{{ .Permalink }}" />
   {{ end }}
-  <link rel="alternate" hreflang="{{ site.LanguageCode | default "en-us" }}" href="{{ .Permalink }}" />
+  <link rel="alternate" hreflang="{{ site.Language.Locale | default "en-us" }}" href="{{ .Permalink }}" />
 
   {{/* Hugo Blox Theme Engine Initialization */}}
   {{/* Uses get_theme_config helper for backward-compatible config resolution */}}
@@ -181,7 +181,7 @@
     <meta property="og:image" content="{{ . }}" />
     <meta property="twitter:image" content="{{ . }}" />
   {{- end -}}
-  <meta property="og:locale" content="{{ site.LanguageCode | default "en-us" }}" />
+  <meta property="og:locale" content="{{ site.Language.Locale | default "en-us" }}" />
   {{ if .IsPage }}
     {{ if not .PublishDate.IsZero }}
       <meta
@@ -303,7 +303,7 @@
   {{/* !CACHED! Initialized once at site level and then cached for each page */}}
   {{- partialCached "init.html" . "hb_init_once" -}}
 
-  {{ $js_license := printf "/*! Hugo Blox Kit Tailwind UI v%s | https://hugoblox.com/ */\n" site.Data.hugoblox.version }}
+  {{ $js_license := printf "/*! Hugo Blox Kit Tailwind UI v%s | https://hugoblox.com/ */\n" hugo.Data.hugoblox.version }}
   {{ $js_license := $js_license | printf "%s/*! Copyright 2016-present George Cushen (https://georgecushen.com/) */\n" }}
   {{ $js_license := $js_license | printf "%s/*! License: https://github.com/HugoBlox/kit/blob/main/LICENSE.md */\n" }}
   {{ $js_bundle_head := $js_license | resources.FromString "js/bundle-head.js" }}

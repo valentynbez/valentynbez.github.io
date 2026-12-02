@@ -1,4 +1,4 @@
-{{ $sig := site.Data.signature }}
+{{ $sig := hugo.Data.signature }}
 {{ $divider := index $sig "divider" }}
 {{ if $divider }}
   {{ $viewBox := index $divider "viewBox" | default "0 0 1000 48" }}

@@ -37,7 +37,7 @@ PARAMETERS:
   {{- $dirFile := path.Split $name -}}
   {{- $pack := .pack | default (strings.Replace $dirFile.Dir "/" "") | default "hero" -}}
   {{- $iconName := $dirFile.File -}}
-  {{- $icon_pack := index site.Data.icons $pack -}}
+  {{- $icon_pack := index hugo.Data.icons $pack -}}
 
   {{- with index (index $icon_pack "icons") $iconName -}}
     {{- /* If this pack stores full SVG strings (hb/brands), return as-is. */ -}}
@@ -53,7 +53,7 @@ PARAMETERS:
       {{- $icon_content = .Content -}}
     {{- else -}}
       {{- /* Fallback to a default icon if not found. */ -}}
-      {{- with index (index site.Data.icons.brands "icons") "hugo" -}}
+      {{- with index (index hugo.Data.icons.brands "icons") "hugo" -}}
         {{- $icon_content = . -}}
       {{- end -}}
     {{- end -}}

@@ -116,7 +116,7 @@
   {{ $author = strings.TrimSpace $author_raw }}
 {{ end }}
 {{ $profile := partial "functions/get_author_profile" $author }}
-{{ $author_data := index site.Data.authors (urlize $author) }}
+{{ $author_data := index hugo.Data.authors (urlize $author) }}
 {{ $email := "" }}
 {{ $email_raw := index $content "email" }}
 {{ if eq (printf "%T" $email_raw) "string" }}

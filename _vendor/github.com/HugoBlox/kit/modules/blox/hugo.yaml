@@ -101,10 +101,16 @@ outputs:
     - LLM
 imaging:
   # High quality defaults for crisp avatar display
-  quality: 90
   resampleFilter: lanczos
   anchor: smart
-  hint: picture
+  jpeg:
+    quality: 90
+  webp:
+    quality: 90
+    hint: picture
+  avif:
+    quality: 90
+    hint: picture
 params:
   locale:
     date_format: 'Jan 2, 2006'

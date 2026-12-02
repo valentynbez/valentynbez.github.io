@@ -7,7 +7,7 @@
 
 {{- $block_type := partial "hbx/resolve-block-param" (dict "config" $block "context" "content section") | default "markdown" -}}
 {{ $block_type = lower $block_type }}
-{{ range $r := site.Data.blox_aliases.renames }}
+{{ range $r := hugo.Data.blox_aliases.renames }}
   {{ $block_type = cond (eq $block_type $r.old) $r.new $block_type }}
 {{ end }}
 {{ $block_path := printf "hbx/blocks/%s/block.html" $block_type }}

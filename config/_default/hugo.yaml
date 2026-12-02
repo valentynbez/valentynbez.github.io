@@ -47,9 +47,15 @@ outputs:
   section: [HTML, RSS]
 imaging:
   resampleFilter: lanczos
-  quality: 82
   anchor: smart
-  hint: picture
+  jpeg:
+    quality: 82
+  webp:
+    quality: 82
+    hint: picture
+  avif:
+    quality: 82
+    hint: picture
 minify:
   disableCSS: false
   disableHTML: false

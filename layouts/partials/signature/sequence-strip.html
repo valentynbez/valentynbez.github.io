@@ -1,6 +1,6 @@
-{{ $sig := site.Data.signature }}
+{{ $sig := hugo.Data.signature }}
 {{ if not $sig }}
-  {{ errorf "Signature error: site.Data.signature not found in data/signature.yaml" }}
+  {{ errorf "Signature error: hugo.Data.signature not found in data/signature.yaml" }}
 {{ end }}
 
 {{ $orf := strings.TrimSpace (default "" $sig.orf) }}

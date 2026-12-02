@@ -1,6 +1,6 @@
 {{ if ne .Params.share false }}
 <section class="flex flex-row flex-wrap justify-center pt-4 text-xl">
-  {{ range where site.Data.page_sharer.links "enable" true }}
+  {{ range where hugo.Data.page_sharer.links "enable" true }}
 
   {{/* Utilise `urlquery` over `htmlEscape` to encode sharing URL */}}
   {{/* See https://github.com/HugoBlox/kit/pull/2726 */}}

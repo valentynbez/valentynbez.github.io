@@ -4,7 +4,7 @@
 
 {{/* ── 1. Google Scholar meta tags ── */}}
 {{ if and .IsPage (eq .Section "publications") }}
-  {{ $author := site.Data.authors.me }}
+  {{ $author := hugo.Data.authors.me }}
   <meta name="citation_title" content="{{ .Title }}" />
   {{ range .Params.authors }}
     {{ $name := . }}
@@ -20,7 +20,7 @@
 
 {{/* ── 2. Person structured data (homepage only, avoids duplication) ── */}}
 {{ if .IsHome }}
-  {{ $author := site.Data.authors.me }}
+  {{ $author := hugo.Data.authors.me }}
   {{ $sameAs := slice }}
   {{ range $author.links }}
     {{ if not (hasPrefix .url "mailto:") }}{{ $sameAs = $sameAs | append .url }}{{ end }}
