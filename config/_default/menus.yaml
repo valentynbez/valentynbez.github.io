@@ -19,6 +19,6 @@ main:
   - name: Social Projects
     url: "/social-projects/"
     weight: 40
-  - name: Donate Now
-    url: "/donate-now/"
+  - name: "✨ Holiday Fundraiser"
+    url: "/holiday-fundraiser/"
     weight: 50

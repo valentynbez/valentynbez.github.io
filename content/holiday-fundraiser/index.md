@@ -1,5 +1,5 @@
 ---
-title: "Donate Now"
+title: "Holiday Fundraiser"
 summary: "Holiday fundraiser for a Voron (Raven) ground-based robotic system for the 1st Battalion of the 114th Brigade in the Donetsk region."
 date: 2026-12-22T00:00:00Z
 type: research
