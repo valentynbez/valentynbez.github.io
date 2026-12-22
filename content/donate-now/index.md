@@ -23,13 +23,14 @@ Holiday fundraiser for the 114th Brigade
 </h1>
 
 <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-3xl mb-6">
+I am supporting my friend <strong>Yevheniia Zelenska</strong> in raising funds for a <strong>"Voron" (Raven)</strong> ground-based robotic system for the 1st Battalion of the 114th Brigade, used for evacuation and logistics missions in the Kramatorsk sector.
 </p>
 
 <!-- Target Strip -->
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 p-5 sm:p-6 rounded-2xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800">
 <div>
 <div class="font-mono text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1">
-Goal / Ціль
+Personal goal / Total needed
 </div>
 <div class="font-mono text-2xl sm:text-3xl font-bold text-emerald-600 dark:text-emerald-400 tracking-tight">
 1000 USD / 6550 USD
@@ -75,7 +76,7 @@ Click any link or copy button
 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 sm:p-5 rounded-xl bg-amber-50/80 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/60 mb-6">
 <div class="text-sm text-slate-800 dark:text-slate-200 leading-relaxed">
 <span class="font-mono text-xs font-semibold uppercase tracking-wider text-amber-800 dark:text-amber-300 block mb-0.5">
-Payment Title / Reference
+Reference
 </span>
 Please include <strong class="font-mono px-1.5 py-0.5 rounded bg-amber-100 dark:bg-amber-900/60 text-amber-900 dark:text-amber-200">Valentyn</strong> in the transfer title or comment when sending your donation.
 </div>
@@ -89,16 +90,13 @@ Please include <strong class="font-mono px-1.5 py-0.5 rounded bg-amber-100 dark:
 <!-- Monobank -->
 <a href="https://send.monobank.ua/jar/8L2sWTYoXK" target="_blank" rel="noopener noreferrer" class="group flex flex-col justify-between p-5 rounded-2xl bg-slate-50/80 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 hover:border-emerald-500/60 dark:hover:border-emerald-400/60 hover:shadow-md transition-all duration-200">
 <div>
-<div class="flex items-center justify-between mb-3">
-<span class="font-mono text-xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded-md">
-UAH / Card
-</span>
-<svg class="w-4 h-4 text-slate-400 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+<div class="flex items-center justify-between gap-2 mb-1">
+<div class="text-lg font-bold text-slate-900 dark:text-slate-100">
+Monobank fundraiser
+</div>
+<svg class="w-4 h-4 shrink-0 text-slate-400 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
 </svg>
-</div>
-<div class="text-lg font-bold text-slate-900 dark:text-slate-100 mb-1">
-Monobank fundraiser
 </div>
 <div class="font-mono text-xs text-slate-500 dark:text-slate-400 break-all">
 send.monobank.ua/jar/8L2sWTYoXK
@@ -115,16 +113,13 @@ Open Monobank jar
 <!-- Revolut -->
 <a href="https://revolut.me/yzelenska" target="_blank" rel="noopener noreferrer" class="group flex flex-col justify-between p-5 rounded-2xl bg-slate-50/80 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 hover:border-emerald-500/60 dark:hover:border-emerald-400/60 hover:shadow-md transition-all duration-200">
 <div>
-<div class="flex items-center justify-between mb-3">
-<span class="font-mono text-xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded-md">
-EUR / Multi
-</span>
-<svg class="w-4 h-4 text-slate-400 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+<div class="flex items-center justify-between gap-2 mb-1">
+<div class="text-lg font-bold text-slate-900 dark:text-slate-100">
+Revolut
+</div>
+<svg class="w-4 h-4 shrink-0 text-slate-400 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
 </svg>
-</div>
-<div class="text-lg font-bold text-slate-900 dark:text-slate-100 mb-1">
-Revolut
 </div>
 <div class="font-mono text-xs text-slate-500 dark:text-slate-400 break-all">
 revolut.me/yzelenska
@@ -141,16 +136,13 @@ Donate via Revolut
 <!-- Wise -->
 <a href="https://wise.com/pay/me/yevheniiaz" target="_blank" rel="noopener noreferrer" class="group flex flex-col justify-between p-5 rounded-2xl bg-slate-50/80 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 hover:border-emerald-500/60 dark:hover:border-emerald-400/60 hover:shadow-md transition-all duration-200">
 <div>
-<div class="flex items-center justify-between mb-3">
-<span class="font-mono text-xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded-md">
-International
-</span>
-<svg class="w-4 h-4 text-slate-400 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+<div class="flex items-center justify-between gap-2 mb-1">
+<div class="text-lg font-bold text-slate-900 dark:text-slate-100">
+Wise
+</div>
+<svg class="w-4 h-4 shrink-0 text-slate-400 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
 </svg>
-</div>
-<div class="text-lg font-bold text-slate-900 dark:text-slate-100 mb-1">
-Wise
 </div>
 <div class="font-mono text-xs text-slate-500 dark:text-slate-400 break-all">
 wise.com/pay/me/yevheniiaz
@@ -214,17 +206,17 @@ About the "Voron" (Raven) Platform
 </div>
 <div>
 <div class="font-mono text-xs font-semibold uppercase tracking-wider text-emerald-800 dark:text-emerald-300 mb-1">
-Humanitarian &amp; Logistics Equipment — Not a Weapon
+Humanitarian &amp; Logistics Equipment
 </div>
 <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed m-0">
-<strong>"Voron" is an unarmed, non-lethal ground platform — not a weapon system.</strong> It carries no armaments and is designed solely to evacuate wounded personnel and transport vital supplies across exposed routes without putting medics and drivers at risk.
+<strong>"Voron" is an unarmed, non-lethal ground platform.</strong> It carries no armaments and is designed to evacuate wounded personnel and transport vital supplies across exposed routes without putting medics and drivers at risk.
 </p>
 </div>
 </div>
 
-<!-- Visual Showcase: Voron Platform & Fundraiser Poster -->
-<div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-stretch">
-<figure class="md:col-span-7 flex flex-col justify-between rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900/60 overflow-hidden m-0">
+<!-- Visual Showcase: Voron Platform & Brigade Video -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+<figure class="flex flex-col justify-between rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900/60 overflow-hidden m-0">
 <div class="flex-1 flex items-center justify-center p-6 sm:p-8 bg-gradient-to-b from-slate-100 to-slate-50 dark:from-slate-800/40 dark:to-slate-900/60">
 <img src="/media/donate/voron-ugv.png" alt="Voron (Raven) unarmed ground-based robotic evacuation and logistics platform" class="max-h-80 w-auto object-contain drop-shadow-md" />
 </div>
@@ -233,45 +225,28 @@ Humanitarian &amp; Logistics Equipment — Not a Weapon
 "Voron" (Raven) Platform
 </div>
 <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 m-0">
-All-terrain electric cargo &amp; casualty evacuation carrier with front towing rings and navigation camera — zero weapons or combat modules.
+All-terrain electric cargo &amp; casualty evacuation carrier with front towing rings and navigation camera.
 </p>
 </figcaption>
 </figure>
 
-<figure class="md:col-span-5 flex flex-col justify-between rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-950 overflow-hidden m-0">
-<div class="flex-1 flex items-center justify-center p-3">
-<img src="/media/donate/fundraiser-poster.jpg" alt="Valentyn Bezshapkin announcing the fundraiser for the Voron unmanned ground vehicle for the 114th Brigade" class="max-h-96 w-auto rounded-xl object-contain" />
-</div>
-<figcaption class="px-5 py-4 border-t border-slate-800 bg-slate-900 text-slate-300">
-<div class="font-mono text-xs font-semibold uppercase tracking-wider text-emerald-400 mb-1">
-Campaign Announcement
-</div>
-<p class="text-xs sm:text-sm text-slate-400 m-0">
-Personal fundraising pledge of 1,000 USD toward the 6,550 USD total for the 114th Brigade.
-</p>
-</figcaption>
-</figure>
-</div>
-
-<!-- Video from the 114th Brigade -->
-<figure class="mt-6 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-950 overflow-hidden m-0">
-<div class="bg-black flex items-center justify-center">
-<video controls playsinline preload="metadata" class="w-full max-h-[30rem] object-contain">
+<figure class="flex flex-col justify-between rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-950 overflow-hidden m-0">
+<div class="flex-1 bg-black flex items-center justify-center">
+<video controls playsinline preload="metadata" class="w-full max-h-96 object-contain">
 <source src="/media/donate/AAD53D80-DE4B-4552-91CC-C318013CADA7.MP4" type="video/mp4" />
 Your browser does not support embedded video. <a href="/media/donate/AAD53D80-DE4B-4552-91CC-C318013CADA7.MP4" class="text-emerald-400 underline">Download the video</a>.
 </video>
 </div>
-<figcaption class="px-5 py-4 border-t border-slate-800 bg-slate-900 text-slate-300 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-<div>
+<figcaption class="px-5 py-4 border-t border-slate-800 bg-slate-900 text-slate-300">
 <div class="font-mono text-xs font-semibold uppercase tracking-wider text-emerald-400 mb-1">
 Video from the 114th Brigade
 </div>
 <p class="text-xs sm:text-sm text-slate-400 m-0">
 Message from the 1st Battalion showing why "Voron" is needed.
 </p>
-</div>
 </figcaption>
 </figure>
+</div>
 </div>
 </div>
 
