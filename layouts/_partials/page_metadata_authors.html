@@ -66,7 +66,13 @@
     {{- $last := partial "author_item" (dict "raw" (index $authors $last_index) "page" $) | strings.TrimSpace -}}
     {{- if and (gt $me_index 1) (lt $me_index $last_index) -}}
       {{- $me := partial "author_item" (dict "raw" (index $authors $me_index) "page" $) | strings.TrimSpace -}}
-      {{- printf "%s, %s, … %s … %s (%d authors)" $first $second $me $last $total | safeHTML -}}
+      {{- if eq $me_index 2 -}}
+        {{- printf "%s, %s, %s, … %s (%d authors)" $first $second $me $last $total | safeHTML -}}
+      {{- else if eq $me_index (sub $last_index 1) -}}
+        {{- printf "%s, %s, … %s, %s (%d authors)" $first $second $me $last $total | safeHTML -}}
+      {{- else -}}
+        {{- printf "%s, %s, … %s … %s (%d authors)" $first $second $me $last $total | safeHTML -}}
+      {{- end -}}
     {{- else -}}
       {{- printf "%s, %s, … %s (%d authors)" $first $second $last $total | safeHTML -}}
     {{- end -}}
