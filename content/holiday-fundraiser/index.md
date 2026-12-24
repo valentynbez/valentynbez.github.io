@@ -3,10 +3,10 @@ title: "Holiday Fundraiser"
 summary: "Holiday fundraiser for a Voron (Raven) ground-based robotic system for the 1st Battalion of the 114th Brigade in the Donetsk region."
 date: 2026-12-22T00:00:00Z
 type: research
-raised: 1913
+raised: 3484
 goal: 6700
 currency: "USD"
-updated: "2026-12-24"
+updated: "2026-12-24 16:06 CET"
 ---
 
 <div class="not-prose max-w-4xl mx-auto mb-16">
