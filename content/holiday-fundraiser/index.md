@@ -37,7 +37,7 @@ I am supporting my friend <strong>Yevheniia Zelenska</strong> in raising funds f
 Total goal
 </div>
 <div class="font-mono text-2xl sm:text-3xl font-bold text-emerald-600 dark:text-emerald-400 tracking-tight">
-6550 USD
+6700 USD
 </div>
 </div>
 <div class="sm:border-l sm:border-slate-200 dark:sm:border-slate-800 sm:pl-5">
