@@ -1,0 +1,47 @@
+{{- $raised := float (.Page.Params.raised | default 0) -}}
+{{- $goal := float (.Page.Params.goal | default 6550) -}}
+{{- $currency := .Page.Params.currency | default "USD" -}}
+{{- $updated := .Page.Params.updated | default "" -}}
+{{- $pct := 0.0 -}}
+{{- if gt $goal 0.0 -}}
+  {{- $pct = mul (div $raised $goal) 100.0 -}}
+{{- end -}}
+{{- $barPct := $pct -}}
+{{- if gt $barPct 100.0 -}}{{- $barPct = 100.0 -}}{{- end -}}
+{{- if lt $barPct 0.0 -}}{{- $barPct = 0.0 -}}{{- end -}}
+
+<div class="mt-4 p-5 sm:p-6 rounded-2xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800">
+  <div class="flex flex-wrap items-baseline justify-between gap-2 mb-3">
+    <div class="flex items-baseline gap-2">
+      <span class="font-mono text-xl sm:text-2xl font-bold text-emerald-600 dark:text-emerald-400">
+        {{ lang.FormatNumber 0 $raised }} {{ $currency }}
+      </span>
+      <span class="font-mono text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+        raised of {{ lang.FormatNumber 0 $goal }} {{ $currency }} goal
+      </span>
+    </div>
+    <span class="font-mono text-sm font-semibold text-slate-700 dark:text-slate-200">
+      {{ printf "%.1f" $pct }}%
+    </span>
+  </div>
+
+  <div
+    class="w-full h-3 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden"
+    role="progressbar"
+    aria-label="Fundraiser progress"
+    aria-valuenow="{{ printf "%.1f" $barPct }}"
+    aria-valuemin="0"
+    aria-valuemax="100"
+  >
+    <div
+      class="h-full rounded-full bg-emerald-600 dark:bg-emerald-500 transition-all duration-500"
+      style="width: {{ printf "%.2f" $barPct }}%;"
+    ></div>
+  </div>
+
+  {{- if $updated }}
+  <div class="mt-2.5 font-mono text-[11px] text-slate-500 dark:text-slate-400 text-right">
+    Last updated: {{ $updated }}
+  </div>
+  {{- end }}
+</div>

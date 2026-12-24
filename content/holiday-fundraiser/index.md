@@ -3,6 +3,10 @@ title: "Holiday Fundraiser"
 summary: "Holiday fundraiser for a Voron (Raven) ground-based robotic system for the 1st Battalion of the 114th Brigade in the Donetsk region."
 date: 2026-12-22T00:00:00Z
 type: research
+raised: 1913
+goal: 6700
+currency: "USD"
+updated: "2026-12-24"
 ---
 
 <div class="not-prose max-w-4xl mx-auto mb-16">
@@ -30,10 +34,10 @@ I am supporting my friend <strong>Yevheniia Zelenska</strong> in raising funds f
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 p-5 sm:p-6 rounded-2xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800">
 <div>
 <div class="font-mono text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1">
-Personal goal / Total needed
+Total goal
 </div>
 <div class="font-mono text-2xl sm:text-3xl font-bold text-emerald-600 dark:text-emerald-400 tracking-tight">
-1000 USD / 6550 USD
+6550 USD
 </div>
 </div>
 <div class="sm:border-l sm:border-slate-200 dark:sm:border-slate-800 sm:pl-5">
@@ -59,6 +63,8 @@ Evacuation &amp; Logistics
 </div>
 </div>
 </div>
+
+{{< fundraiser-progress >}}
 </div>
 
 <!-- Credentials for Donations (Top Action Section) -->
